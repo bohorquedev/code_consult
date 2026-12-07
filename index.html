@@ -114,22 +114,62 @@
       </div>
     </section>
 
-    <section class="testimonials container" id="testimonials">
-      <div class="testimonial-head">
+<section class="testimonials container" id="testimonials">
+
+    <div class="testimonial-head">
         <h2>Don’t just take my word for it</h2>
+
         <div class="slider-buttons">
-          <button type="button" aria-label="Previous testimonial">←</button>
-          <button type="button" aria-label="Next testimonial">→</button>
+            <label for="slide1">←</label>
+            <label for="slide2">→</label>
         </div>
-      </div>
-      <div class="testimonial-grid">
-        <div class="quote-card">
-          <div class="quote-mark">“</div>
-          <p>Great communication, thoughtful solutions and a smooth process from the first conversation to launch.</p>
+    </div>
+
+    <div class="carousel">
+
+        <input type="radio" name="slider" id="slide1" checked>
+        <input type="radio" name="slider" id="slide2">
+        <input type="radio" name="slider" id="slide3">
+
+        <div class="carousel-track">
+
+            <div class="testimonial-slide">
+                <div class="quote-card">
+                    <span class="quote-mark">“</span>
+                    <p>Great communication, thoughtful solutions and a smooth process from the first conversation to launch.</p>
+                    <h3>Michael Anderson</h3>
+                    <span>Business Owner</span>
+                </div>
+
+                <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1100&q=85" alt="Team working">
+            </div>
+
+            <div class="testimonial-slide">
+                <div class="quote-card">
+                    <span class="quote-mark">“</span>
+                    <p>The development process was excellent. Everything was delivered on time and exceeded my expectations.</p>
+                    <h3>James Wilson</h3>
+                    <span>Startup Founder</span>
+                </div>
+
+                <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1100&q=85" alt="Developers collaborating">
+            </div>
+
+            <div class="testimonial-slide">
+                <div class="quote-card">
+                    <span class="quote-mark">“</span>
+                    <p>Professional service, clean code and excellent communication throughout the entire project.</p>
+                    <h3>Daniel Smith</h3>
+                    <span>Product Manager</span>
+                </div>
+
+                <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1100&q=85" alt="Modern office">
+            </div>
+
         </div>
-        <img class="team-image" src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1100&q=85" alt="A team collaborating in an office">
-      </div>
-    </section>
+    </div>
+
+</section>
   </main>
 
   <footer>
